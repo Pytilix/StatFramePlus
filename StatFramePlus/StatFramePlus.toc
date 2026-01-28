@@ -1,0 +1,14 @@
+## Interface: 120000
+## Title: StatFramePlus (New M+ !key and LFG Overlay!)
+## Notes: FPS/MS Tracker for Midnight 12.0!
+## Author: Pytilix
+## Version: 26.03
+## X-License: All Rights Reserved
+## X-Copyright: Copyright (c) 2021-2026 Pytilix. All rights reserved.
+## SavedVariables: StatsFrameDB
+## IconTexture: Interface\AddOns\StatFramePlus\media\logo.tga
+
+
+sal.lua
+key.lua
+StatFramePlus.lua
